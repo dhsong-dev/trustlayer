@@ -1,0 +1,35 @@
+{
+  "name": "trustlayer",
+  "version": "0.1.0",
+  "description": "AI Agent Escrow Protocol — x402-native escrow for the agentic economy",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "shared",
+    "test"
+  ],
+  "scripts": {
+    "contracts:compile": "cd packages/contracts && npx hardhat compile",
+    "contracts:test": "cd packages/contracts && npx hardhat test",
+    "contracts:deploy": "cd packages/contracts && npx hardhat run scripts/deploy.ts --network baseSepolia",
+    "api:dev": "cd packages/api && npm run dev",
+    "api:build": "cd packages/api && npm run build",
+    "web:dev": "cd packages/web && npm run dev",
+    "test:e2e": "cd test && npm test",
+    "test:simulate": "cd test && npx ts-node simulator/scenarios.ts"
+  },
+  "keywords": [
+    "x402",
+    "escrow",
+    "ai-agent",
+    "usdc",
+    "base",
+    "ethereum",
+    "smart-contract"
+  ],
+  "author": "TrustLayer",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
