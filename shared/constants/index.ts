@@ -31,8 +31,8 @@ export const X402_FACILITATOR_MAINNET = "https://x402.org/facilitator"; // TBD
 // Fee
 // ============================================
 
-export const FEE_PERCENT = 50;         // 0.5% = 50 basis points
-export const FEE_BASIS_POINTS = 10000; // 100% = 10000
+export const FEE_BASIS_POINTS = 50;              // 0.5% = 50 basis points (matches contract)
+export const BASIS_POINTS_DENOMINATOR = 10000;   // 100% = 10000 (matches contract)
 export const MIN_FEE_USD = 0.01;
 export const MAX_FEE_USD = 50;
 

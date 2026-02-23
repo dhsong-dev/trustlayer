@@ -1,0 +1,28 @@
+{
+  "name": "@trustlayer/test",
+  "version": "0.1.0",
+  "description": "TrustLayer E2E tests & agent simulators",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "vitest run --dir e2e",
+    "test:edge": "vitest run e2e/edgeCases.test.ts",
+    "simulate": "tsx simulator/scenarios.ts",
+    "simulate:happy": "tsx simulator/scenarios.ts --scenario happy",
+    "simulate:timeout": "tsx simulator/scenarios.ts --scenario timeout",
+    "simulate:dispute": "tsx simulator/scenarios.ts --scenario dispute",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

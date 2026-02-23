@@ -1,1 +1,1 @@
-export * from "./escrow";
+export * from "./escrow.js";
